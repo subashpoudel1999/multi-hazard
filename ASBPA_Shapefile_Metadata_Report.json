@@ -1,0 +1,44 @@
+{
+  "ca": {
+    "shore": {
+      "filepath": "0. shapefiles\\shore_ca.shp",
+      "filename": "shore_ca.shp",
+      "error": "Component rings have coordinate sequences, but the polygon does not",
+      "feature_count": 0
+    },
+    "inland": {
+      "filepath": "0. shapefiles\\inland_ca.shp",
+      "filename": "inland_ca.shp",
+      "error": "Component rings have coordinate sequences, but the polygon does not",
+      "feature_count": 0
+    }
+  },
+  "or": {
+    "shore": {
+      "filepath": "0. shapefiles\\shore_or.shp",
+      "filename": "shore_or.shp",
+      "error": "Component rings have coordinate sequences, but the polygon does not",
+      "feature_count": 0
+    },
+    "inland": {
+      "filepath": "0. shapefiles\\inland_or.shp",
+      "filename": "inland_or.shp",
+      "error": "Component rings have coordinate sequences, but the polygon does not",
+      "feature_count": 0
+    }
+  },
+  "wa": {
+    "shore": {
+      "filepath": "0. shapefiles\\shore_wa.shp",
+      "filename": "shore_wa.shp",
+      "error": "Component rings have coordinate sequences, but the polygon does not",
+      "feature_count": 0
+    },
+    "inland": {
+      "filepath": "0. shapefiles\\inland_wa.shp",
+      "filename": "inland_wa.shp",
+      "error": "Component rings have coordinate sequences, but the polygon does not",
+      "feature_count": 0
+    }
+  }
+}

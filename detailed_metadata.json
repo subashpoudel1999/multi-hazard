@@ -1,0 +1,2893 @@
+{
+  "ca": {
+    "shore": {
+      "filepath": "0. shapefiles\\shore_ca.shp",
+      "filename": "shore_ca.shp",
+      "file_size_mb": 1.35,
+      "basic_info": {
+        "feature_count": 20,
+        "is_empty": false,
+        "column_count": 19,
+        "data_columns": 18
+      },
+      "crs_info": {
+        "crs_string": "EPSG:4269",
+        "crs_name": "NAD83",
+        "is_geographic": true,
+        "is_projected": false,
+        "epsg_code": 4269,
+        "units": "degrees"
+      },
+      "geometry_analysis": {
+        "geometry_types": {
+          "Polygon": 16,
+          "MultiPolygon": 4
+        },
+        "primary_type": "Polygon",
+        "valid_geometries": 20,
+        "invalid_geometries": 0,
+        "percent_valid": 100.0,
+        "null_geometries": 0,
+        "area_stats_sq_degrees": {
+          "min": 0.06141025176600019,
+          "max": 1.2031892085299982,
+          "mean": 0.542769132775875,
+          "median": 0.3438370189919996,
+          "total": 10.8553826555175
+        },
+        "area_stats_approx_km2": {
+          "min": 756.6357120088884,
+          "max": 14824.494238298108,
+          "mean": 6687.458484931556,
+          "total": 133749.16969863113
+        },
+        "bounding_box": {
+          "west": -124.482003,
+          "south": 32.529508,
+          "east": -116.08088,
+          "north": 42.000787,
+          "width_degrees": 8.401123000000013,
+          "height_degrees": 9.471279000000003
+        },
+        "sample_geometry": "POLYGON ((-124.482003 40.440318, -124.479158 40.452636, -124.475894 40.459762, -124.470646 40.465927, -124.470153 40.466341, -124.465785 40.470012,..."
+      },
+      "attribute_analysis": {
+        "field_count": 18,
+        "field_names": [
+          "STATEFP",
+          "COUNTYFP",
+          "BASID",
+          "COUNTYNS",
+          "NAMELSAD",
+          "LSAD",
+          "FUNCSTAT",
+          "CLASSFP",
+          "CHNG_TYPE",
+          "EFF_DATE",
+          "AUTHTYPE",
+          "DOCU",
+          "FORM_ID",
+          "AREA",
+          "RELATE",
+          "JUSTIFY",
+          "NAME",
+          "VINTAGE"
+        ],
+        "fields": [
+          {
+            "name": "STATEFP",
+            "dtype": "object",
+            "total_count": 20,
+            "non_null_count": 20,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "06",
+              "06",
+              "06",
+              "06",
+              "06"
+            ],
+            "all_unique_values": [
+              "06"
+            ],
+            "data_category": "text",
+            "min_length": 2,
+            "max_length": 2,
+            "avg_length": 2.0,
+            "value_frequency": {
+              "06": 20
+            }
+          },
+          {
+            "name": "COUNTYFP",
+            "dtype": "object",
+            "total_count": 20,
+            "non_null_count": 20,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 20,
+            "sample_values": [
+              "023",
+              "059",
+              "053",
+              "111",
+              "041"
+            ],
+            "data_category": "text",
+            "min_length": 3,
+            "max_length": 3,
+            "avg_length": 3.0,
+            "value_frequency": {
+              "023": 1,
+              "059": 1,
+              "087": 1,
+              "055": 1,
+              "095": 1,
+              "097": 1,
+              "075": 1,
+              "083": 1,
+              "015": 1,
+              "013": 1
+            }
+          },
+          {
+            "name": "BASID",
+            "dtype": "object",
+            "total_count": 20,
+            "non_null_count": 20,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 20,
+            "sample_values": [
+              "20602300000",
+              "20605900000",
+              "20605300000",
+              "20611100000",
+              "20604100000"
+            ],
+            "data_category": "text",
+            "min_length": 11,
+            "max_length": 11,
+            "avg_length": 11.0,
+            "value_frequency": {
+              "20602300000": 1,
+              "20605900000": 1,
+              "20608700000": 1,
+              "20605500000": 1,
+              "20609500000": 1,
+              "20609700000": 1,
+              "20607500000": 1,
+              "20608300000": 1,
+              "20601500000": 1,
+              "20601300000": 1
+            }
+          },
+          {
+            "name": "COUNTYNS",
+            "dtype": "object",
+            "total_count": 20,
+            "non_null_count": 20,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 20,
+            "sample_values": [
+              "01681908",
+              "00277294",
+              "00277291",
+              "00277320",
+              "00277285"
+            ],
+            "data_category": "text",
+            "min_length": 8,
+            "max_length": 8,
+            "avg_length": 8.0,
+            "value_frequency": {
+              "01681908": 1,
+              "00277294": 1,
+              "00277308": 1,
+              "00277292": 1,
+              "00277312": 1,
+              "01657246": 1,
+              "00277302": 1,
+              "00277306": 1,
+              "01682074": 1,
+              "01675903": 1
+            }
+          },
+          {
+            "name": "NAMELSAD",
+            "dtype": "object",
+            "total_count": 20,
+            "non_null_count": 20,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 20,
+            "sample_values": [
+              "Humboldt County",
+              "Orange County",
+              "Monterey County",
+              "Ventura County",
+              "Marin County"
+            ],
+            "data_category": "text",
+            "min_length": 11,
+            "max_length": 22,
+            "avg_length": 15.9,
+            "value_frequency": {
+              "Humboldt County": 1,
+              "Orange County": 1,
+              "Santa Cruz County": 1,
+              "Napa County": 1,
+              "Solano County": 1,
+              "Sonoma County": 1,
+              "San Francisco County": 1,
+              "Santa Barbara County": 1,
+              "Del Norte County": 1,
+              "Contra Costa County": 1
+            }
+          },
+          {
+            "name": "LSAD",
+            "dtype": "object",
+            "total_count": 20,
+            "non_null_count": 20,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "06",
+              "06",
+              "06",
+              "06",
+              "06"
+            ],
+            "all_unique_values": [
+              "06"
+            ],
+            "data_category": "text",
+            "min_length": 2,
+            "max_length": 2,
+            "avg_length": 2.0,
+            "value_frequency": {
+              "06": 20
+            }
+          },
+          {
+            "name": "FUNCSTAT",
+            "dtype": "object",
+            "total_count": 20,
+            "non_null_count": 20,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 2,
+            "sample_values": [
+              "A",
+              "A",
+              "A",
+              "A",
+              "A"
+            ],
+            "all_unique_values": [
+              "A",
+              "C"
+            ],
+            "data_category": "text",
+            "min_length": 1,
+            "max_length": 1,
+            "avg_length": 1.0,
+            "value_frequency": {
+              "A": 19,
+              "C": 1
+            }
+          },
+          {
+            "name": "CLASSFP",
+            "dtype": "object",
+            "total_count": 20,
+            "non_null_count": 20,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 2,
+            "sample_values": [
+              "H1",
+              "H1",
+              "H1",
+              "H1",
+              "H1"
+            ],
+            "all_unique_values": [
+              "H1",
+              "H6"
+            ],
+            "data_category": "text",
+            "min_length": 2,
+            "max_length": 2,
+            "avg_length": 2.0,
+            "value_frequency": {
+              "H1": 19,
+              "H6": 1
+            }
+          },
+          {
+            "name": "CHNG_TYPE",
+            "dtype": "object",
+            "total_count": 20,
+            "non_null_count": 0,
+            "null_count": 20,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "EFF_DATE",
+            "dtype": "datetime64[ms]",
+            "total_count": 20,
+            "non_null_count": 0,
+            "null_count": 20,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "datetime"
+          },
+          {
+            "name": "AUTHTYPE",
+            "dtype": "object",
+            "total_count": 20,
+            "non_null_count": 0,
+            "null_count": 20,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "DOCU",
+            "dtype": "object",
+            "total_count": 20,
+            "non_null_count": 0,
+            "null_count": 20,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "FORM_ID",
+            "dtype": "object",
+            "total_count": 20,
+            "non_null_count": 0,
+            "null_count": 20,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "AREA",
+            "dtype": "float64",
+            "total_count": 20,
+            "non_null_count": 0,
+            "null_count": 20,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "other"
+          },
+          {
+            "name": "RELATE",
+            "dtype": "object",
+            "total_count": 20,
+            "non_null_count": 0,
+            "null_count": 20,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "JUSTIFY",
+            "dtype": "object",
+            "total_count": 20,
+            "non_null_count": 0,
+            "null_count": 20,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "NAME",
+            "dtype": "object",
+            "total_count": 20,
+            "non_null_count": 20,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 20,
+            "sample_values": [
+              "Humboldt",
+              "Orange",
+              "Monterey",
+              "Ventura",
+              "Marin"
+            ],
+            "data_category": "text",
+            "min_length": 4,
+            "max_length": 15,
+            "avg_length": 8.9,
+            "value_frequency": {
+              "Humboldt": 1,
+              "Orange": 1,
+              "Santa Cruz": 1,
+              "Napa": 1,
+              "Solano": 1,
+              "Sonoma": 1,
+              "San Francisco": 1,
+              "Santa Barbara": 1,
+              "Del Norte": 1,
+              "Contra Costa": 1
+            }
+          },
+          {
+            "name": "VINTAGE",
+            "dtype": "object",
+            "total_count": 20,
+            "non_null_count": 0,
+            "null_count": 20,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          }
+        ]
+      },
+      "data_quality": {
+        "issues_found": 1,
+        "issues": [
+          "180 null values across all attributes"
+        ],
+        "overall_quality": "Fair"
+      },
+      "census_analysis": {
+        "data_type": "US Census County Data",
+        "states_included": [
+          "06"
+        ],
+        "counties_count": 20,
+        "fips_codes": [
+          "06023",
+          "06059",
+          "06053",
+          "06111",
+          "06041",
+          "06001",
+          "06045",
+          "06081",
+          "06079",
+          "06073"
+        ],
+        "county_names": [
+          "Alameda",
+          "Contra Costa",
+          "Del Norte",
+          "Humboldt",
+          "Los Angeles",
+          "Marin",
+          "Mendocino",
+          "Monterey",
+          "Napa",
+          "Orange",
+          "San Diego",
+          "San Francisco",
+          "San Luis Obispo",
+          "San Mateo",
+          "Santa Barbara",
+          "Santa Clara",
+          "Santa Cruz",
+          "Solano",
+          "Sonoma",
+          "Ventura"
+        ]
+      },
+      "status": "Successfully analyzed"
+    },
+    "inland": {
+      "filepath": "0. shapefiles\\inland_ca.shp",
+      "filename": "inland_ca.shp",
+      "file_size_mb": 0.73,
+      "basic_info": {
+        "feature_count": 9,
+        "is_empty": false,
+        "column_count": 19,
+        "data_columns": 18
+      },
+      "crs_info": {
+        "crs_string": "EPSG:4269",
+        "crs_name": "NAD83",
+        "is_geographic": true,
+        "is_projected": false,
+        "epsg_code": 4269,
+        "units": "degrees"
+      },
+      "geometry_analysis": {
+        "geometry_types": {
+          "Polygon": 9
+        },
+        "primary_type": "Polygon",
+        "valid_geometries": 9,
+        "invalid_geometries": 0,
+        "percent_valid": 100.0,
+        "null_geometries": 0,
+        "area_stats_sq_degrees": {
+          "min": 0.16393592227650045,
+          "max": 5.132195222344998,
+          "mean": 1.2308434890311104,
+          "median": 0.3786683668325004,
+          "total": 11.077591401279994
+        },
+        "area_stats_approx_km2": {
+          "min": 2019.854498368762,
+          "max": 63233.77733451272,
+          "mean": 15165.222628352312,
+          "total": 136487.00365517082
+        },
+        "bounding_box": {
+          "west": -123.719174,
+          "south": 33.425933,
+          "east": -114.131211,
+          "north": 42.009503,
+          "width_degrees": 9.587963000000002,
+          "height_degrees": 8.583570000000002
+        },
+        "sample_geometry": "POLYGON ((-121.17845 37.705529, -121.178859 37.704995, -121.179129 37.704753, -121.179144 37.704739, -121.179397 37.704618, -121.179858 37.704147, ..."
+      },
+      "attribute_analysis": {
+        "field_count": 18,
+        "field_names": [
+          "STATEFP",
+          "COUNTYFP",
+          "BASID",
+          "COUNTYNS",
+          "NAMELSAD",
+          "LSAD",
+          "FUNCSTAT",
+          "CLASSFP",
+          "CHNG_TYPE",
+          "EFF_DATE",
+          "AUTHTYPE",
+          "DOCU",
+          "FORM_ID",
+          "AREA",
+          "RELATE",
+          "JUSTIFY",
+          "NAME",
+          "VINTAGE"
+        ],
+        "fields": [
+          {
+            "name": "STATEFP",
+            "dtype": "object",
+            "total_count": 9,
+            "non_null_count": 9,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "06",
+              "06",
+              "06",
+              "06",
+              "06"
+            ],
+            "all_unique_values": [
+              "06"
+            ],
+            "data_category": "text",
+            "min_length": 2,
+            "max_length": 2,
+            "avg_length": 2.0,
+            "value_frequency": {
+              "06": 9
+            }
+          },
+          {
+            "name": "COUNTYFP",
+            "dtype": "object",
+            "total_count": 9,
+            "non_null_count": 9,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 9,
+            "sample_values": [
+              "077",
+              "105",
+              "071",
+              "113",
+              "093"
+            ],
+            "all_unique_values": [
+              "077",
+              "105",
+              "071",
+              "113",
+              "093",
+              "069",
+              "101",
+              "067",
+              "065"
+            ],
+            "data_category": "text",
+            "min_length": 3,
+            "max_length": 3,
+            "avg_length": 3.0,
+            "value_frequency": {
+              "077": 1,
+              "105": 1,
+              "071": 1,
+              "113": 1,
+              "093": 1,
+              "069": 1,
+              "101": 1,
+              "067": 1,
+              "065": 1
+            }
+          },
+          {
+            "name": "BASID",
+            "dtype": "object",
+            "total_count": 9,
+            "non_null_count": 9,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 9,
+            "sample_values": [
+              "20607700000",
+              "20610500000",
+              "20607100000",
+              "20611300000",
+              "20609300000"
+            ],
+            "all_unique_values": [
+              "20607700000",
+              "20610500000",
+              "20607100000",
+              "20611300000",
+              "20609300000",
+              "20606900000",
+              "20610100000",
+              "20606700000",
+              "20606500000"
+            ],
+            "data_category": "text",
+            "min_length": 11,
+            "max_length": 11,
+            "avg_length": 11.0,
+            "value_frequency": {
+              "20607700000": 1,
+              "20610500000": 1,
+              "20607100000": 1,
+              "20611300000": 1,
+              "20609300000": 1,
+              "20606900000": 1,
+              "20610100000": 1,
+              "20606700000": 1,
+              "20606500000": 1
+            }
+          },
+          {
+            "name": "COUNTYNS",
+            "dtype": "object",
+            "total_count": 9,
+            "non_null_count": 9,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 9,
+            "sample_values": [
+              "00277303",
+              "00277317",
+              "00277300",
+              "00277321",
+              "00277311"
+            ],
+            "all_unique_values": [
+              "00277303",
+              "00277317",
+              "00277300",
+              "00277321",
+              "00277311",
+              "00277299",
+              "00277315",
+              "00277298",
+              "00277297"
+            ],
+            "data_category": "text",
+            "min_length": 8,
+            "max_length": 8,
+            "avg_length": 8.0,
+            "value_frequency": {
+              "00277303": 1,
+              "00277317": 1,
+              "00277300": 1,
+              "00277321": 1,
+              "00277311": 1,
+              "00277299": 1,
+              "00277315": 1,
+              "00277298": 1,
+              "00277297": 1
+            }
+          },
+          {
+            "name": "NAMELSAD",
+            "dtype": "object",
+            "total_count": 9,
+            "non_null_count": 9,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 9,
+            "sample_values": [
+              "San Joaquin County",
+              "Trinity County",
+              "San Bernardino County",
+              "Yolo County",
+              "Siskiyou County"
+            ],
+            "all_unique_values": [
+              "San Joaquin County",
+              "Trinity County",
+              "San Bernardino County",
+              "Yolo County",
+              "Siskiyou County",
+              "San Benito County",
+              "Sutter County",
+              "Sacramento County",
+              "Riverside County"
+            ],
+            "data_category": "text",
+            "min_length": 11,
+            "max_length": 21,
+            "avg_length": 15.777777777777779,
+            "value_frequency": {
+              "San Joaquin County": 1,
+              "Trinity County": 1,
+              "San Bernardino County": 1,
+              "Yolo County": 1,
+              "Siskiyou County": 1,
+              "San Benito County": 1,
+              "Sutter County": 1,
+              "Sacramento County": 1,
+              "Riverside County": 1
+            }
+          },
+          {
+            "name": "LSAD",
+            "dtype": "object",
+            "total_count": 9,
+            "non_null_count": 9,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "06",
+              "06",
+              "06",
+              "06",
+              "06"
+            ],
+            "all_unique_values": [
+              "06"
+            ],
+            "data_category": "text",
+            "min_length": 2,
+            "max_length": 2,
+            "avg_length": 2.0,
+            "value_frequency": {
+              "06": 9
+            }
+          },
+          {
+            "name": "FUNCSTAT",
+            "dtype": "object",
+            "total_count": 9,
+            "non_null_count": 9,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "A",
+              "A",
+              "A",
+              "A",
+              "A"
+            ],
+            "all_unique_values": [
+              "A"
+            ],
+            "data_category": "text",
+            "min_length": 1,
+            "max_length": 1,
+            "avg_length": 1.0,
+            "value_frequency": {
+              "A": 9
+            }
+          },
+          {
+            "name": "CLASSFP",
+            "dtype": "object",
+            "total_count": 9,
+            "non_null_count": 9,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "H1",
+              "H1",
+              "H1",
+              "H1",
+              "H1"
+            ],
+            "all_unique_values": [
+              "H1"
+            ],
+            "data_category": "text",
+            "min_length": 2,
+            "max_length": 2,
+            "avg_length": 2.0,
+            "value_frequency": {
+              "H1": 9
+            }
+          },
+          {
+            "name": "CHNG_TYPE",
+            "dtype": "object",
+            "total_count": 9,
+            "non_null_count": 0,
+            "null_count": 9,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "EFF_DATE",
+            "dtype": "datetime64[ms]",
+            "total_count": 9,
+            "non_null_count": 0,
+            "null_count": 9,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "datetime"
+          },
+          {
+            "name": "AUTHTYPE",
+            "dtype": "object",
+            "total_count": 9,
+            "non_null_count": 0,
+            "null_count": 9,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "DOCU",
+            "dtype": "object",
+            "total_count": 9,
+            "non_null_count": 0,
+            "null_count": 9,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "FORM_ID",
+            "dtype": "object",
+            "total_count": 9,
+            "non_null_count": 0,
+            "null_count": 9,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "AREA",
+            "dtype": "float64",
+            "total_count": 9,
+            "non_null_count": 0,
+            "null_count": 9,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "other"
+          },
+          {
+            "name": "RELATE",
+            "dtype": "object",
+            "total_count": 9,
+            "non_null_count": 0,
+            "null_count": 9,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "JUSTIFY",
+            "dtype": "object",
+            "total_count": 9,
+            "non_null_count": 0,
+            "null_count": 9,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "NAME",
+            "dtype": "object",
+            "total_count": 9,
+            "non_null_count": 9,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 9,
+            "sample_values": [
+              "San Joaquin",
+              "Trinity",
+              "San Bernardino",
+              "Yolo",
+              "Siskiyou"
+            ],
+            "all_unique_values": [
+              "San Joaquin",
+              "Trinity",
+              "San Bernardino",
+              "Yolo",
+              "Siskiyou",
+              "San Benito",
+              "Sutter",
+              "Sacramento",
+              "Riverside"
+            ],
+            "data_category": "text",
+            "min_length": 4,
+            "max_length": 14,
+            "avg_length": 8.777777777777779,
+            "value_frequency": {
+              "San Joaquin": 1,
+              "Trinity": 1,
+              "San Bernardino": 1,
+              "Yolo": 1,
+              "Siskiyou": 1,
+              "San Benito": 1,
+              "Sutter": 1,
+              "Sacramento": 1,
+              "Riverside": 1
+            }
+          },
+          {
+            "name": "VINTAGE",
+            "dtype": "object",
+            "total_count": 9,
+            "non_null_count": 0,
+            "null_count": 9,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          }
+        ]
+      },
+      "data_quality": {
+        "issues_found": 1,
+        "issues": [
+          "81 null values across all attributes"
+        ],
+        "overall_quality": "Fair"
+      },
+      "census_analysis": {
+        "data_type": "US Census County Data",
+        "states_included": [
+          "06"
+        ],
+        "counties_count": 9,
+        "fips_codes": [
+          "06077",
+          "06105",
+          "06071",
+          "06113",
+          "06093",
+          "06069",
+          "06101",
+          "06067",
+          "06065"
+        ],
+        "county_names": [
+          "Riverside",
+          "Sacramento",
+          "San Benito",
+          "San Bernardino",
+          "San Joaquin",
+          "Siskiyou",
+          "Sutter",
+          "Trinity",
+          "Yolo"
+        ]
+      },
+      "status": "Successfully analyzed"
+    }
+  },
+  "or": {
+    "shore": {
+      "filepath": "0. shapefiles\\shore_or.shp",
+      "filename": "shore_or.shp",
+      "file_size_mb": 0.34,
+      "basic_info": {
+        "feature_count": 7,
+        "is_empty": false,
+        "column_count": 19,
+        "data_columns": 18
+      },
+      "crs_info": {
+        "crs_string": "EPSG:4269",
+        "crs_name": "NAD83",
+        "is_geographic": true,
+        "is_projected": false,
+        "epsg_code": 4269,
+        "units": "degrees"
+      },
+      "geometry_analysis": {
+        "geometry_types": {
+          "Polygon": 7
+        },
+        "primary_type": "Polygon",
+        "valid_geometries": 7,
+        "invalid_geometries": 0,
+        "percent_valid": 100.0,
+        "null_geometries": 0,
+        "area_stats_sq_degrees": {
+          "min": 0.3260556934760004,
+          "max": 1.4743755236290006,
+          "mean": 0.7144929093830721,
+          "median": 0.5180090146369992,
+          "total": 5.001450365681505
+        },
+        "area_stats_approx_km2": {
+          "min": 4017.3321993178006,
+          "max": 18165.780826632916,
+          "mean": 8803.267136508832,
+          "total": 61622.86995556182
+        },
+        "bounding_box": {
+          "west": -124.703541,
+          "south": 41.99558,
+          "east": -121.768016,
+          "north": 46.299099,
+          "width_degrees": 2.9355249999999984,
+          "height_degrees": 4.303519000000001
+        },
+        "sample_geometry": "POLYGON ((-123.720065 44.432329, -123.720041 44.428069, -123.720029 44.426145, -123.720022 44.424958, -123.720008 44.422531, -123.719987 44.418799,..."
+      },
+      "attribute_analysis": {
+        "field_count": 18,
+        "field_names": [
+          "STATEFP",
+          "COUNTYFP",
+          "BASID",
+          "COUNTYNS",
+          "NAMELSAD",
+          "LSAD",
+          "FUNCSTAT",
+          "CLASSFP",
+          "CHNG_TYPE",
+          "EFF_DATE",
+          "AUTHTYPE",
+          "DOCU",
+          "FORM_ID",
+          "AREA",
+          "RELATE",
+          "JUSTIFY",
+          "NAME",
+          "VINTAGE"
+        ],
+        "fields": [
+          {
+            "name": "STATEFP",
+            "dtype": "object",
+            "total_count": 7,
+            "non_null_count": 7,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "41",
+              "41",
+              "41",
+              "41",
+              "41"
+            ],
+            "all_unique_values": [
+              "41"
+            ],
+            "data_category": "text",
+            "min_length": 2,
+            "max_length": 2,
+            "avg_length": 2.0,
+            "value_frequency": {
+              "41": 7
+            }
+          },
+          {
+            "name": "COUNTYFP",
+            "dtype": "object",
+            "total_count": 7,
+            "non_null_count": 7,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 7,
+            "sample_values": [
+              "041",
+              "057",
+              "011",
+              "019",
+              "039"
+            ],
+            "all_unique_values": [
+              "041",
+              "057",
+              "011",
+              "019",
+              "039",
+              "007",
+              "015"
+            ],
+            "data_category": "text",
+            "min_length": 3,
+            "max_length": 3,
+            "avg_length": 3.0,
+            "value_frequency": {
+              "041": 1,
+              "057": 1,
+              "011": 1,
+              "019": 1,
+              "039": 1,
+              "007": 1,
+              "015": 1
+            }
+          },
+          {
+            "name": "BASID",
+            "dtype": "object",
+            "total_count": 7,
+            "non_null_count": 7,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 7,
+            "sample_values": [
+              "24104100000",
+              "24105700000",
+              "24101100000",
+              "24101900000",
+              "24103900000"
+            ],
+            "all_unique_values": [
+              "24104100000",
+              "24105700000",
+              "24101100000",
+              "24101900000",
+              "24103900000",
+              "24100700000",
+              "24101500000"
+            ],
+            "data_category": "text",
+            "min_length": 11,
+            "max_length": 11,
+            "avg_length": 11.0,
+            "value_frequency": {
+              "24104100000": 1,
+              "24105700000": 1,
+              "24101100000": 1,
+              "24101900000": 1,
+              "24103900000": 1,
+              "24100700000": 1,
+              "24101500000": 1
+            }
+          },
+          {
+            "name": "COUNTYNS",
+            "dtype": "object",
+            "total_count": 7,
+            "non_null_count": 7,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 7,
+            "sample_values": [
+              "01135856",
+              "01135864",
+              "01135848",
+              "01135849",
+              "01135855"
+            ],
+            "all_unique_values": [
+              "01135856",
+              "01135864",
+              "01135848",
+              "01135849",
+              "01135855",
+              "01135846",
+              "01155129"
+            ],
+            "data_category": "text",
+            "min_length": 8,
+            "max_length": 8,
+            "avg_length": 8.0,
+            "value_frequency": {
+              "01135856": 1,
+              "01135864": 1,
+              "01135848": 1,
+              "01135849": 1,
+              "01135855": 1,
+              "01135846": 1,
+              "01155129": 1
+            }
+          },
+          {
+            "name": "NAMELSAD",
+            "dtype": "object",
+            "total_count": 7,
+            "non_null_count": 7,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 7,
+            "sample_values": [
+              "Lincoln County",
+              "Tillamook County",
+              "Coos County",
+              "Douglas County",
+              "Lane County"
+            ],
+            "all_unique_values": [
+              "Lincoln County",
+              "Tillamook County",
+              "Coos County",
+              "Douglas County",
+              "Lane County",
+              "Clatsop County",
+              "Curry County"
+            ],
+            "data_category": "text",
+            "min_length": 11,
+            "max_length": 16,
+            "avg_length": 13.142857142857142,
+            "value_frequency": {
+              "Lincoln County": 1,
+              "Tillamook County": 1,
+              "Coos County": 1,
+              "Douglas County": 1,
+              "Lane County": 1,
+              "Clatsop County": 1,
+              "Curry County": 1
+            }
+          },
+          {
+            "name": "LSAD",
+            "dtype": "object",
+            "total_count": 7,
+            "non_null_count": 7,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "06",
+              "06",
+              "06",
+              "06",
+              "06"
+            ],
+            "all_unique_values": [
+              "06"
+            ],
+            "data_category": "text",
+            "min_length": 2,
+            "max_length": 2,
+            "avg_length": 2.0,
+            "value_frequency": {
+              "06": 7
+            }
+          },
+          {
+            "name": "FUNCSTAT",
+            "dtype": "object",
+            "total_count": 7,
+            "non_null_count": 7,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "A",
+              "A",
+              "A",
+              "A",
+              "A"
+            ],
+            "all_unique_values": [
+              "A"
+            ],
+            "data_category": "text",
+            "min_length": 1,
+            "max_length": 1,
+            "avg_length": 1.0,
+            "value_frequency": {
+              "A": 7
+            }
+          },
+          {
+            "name": "CLASSFP",
+            "dtype": "object",
+            "total_count": 7,
+            "non_null_count": 7,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "H1",
+              "H1",
+              "H1",
+              "H1",
+              "H1"
+            ],
+            "all_unique_values": [
+              "H1"
+            ],
+            "data_category": "text",
+            "min_length": 2,
+            "max_length": 2,
+            "avg_length": 2.0,
+            "value_frequency": {
+              "H1": 7
+            }
+          },
+          {
+            "name": "CHNG_TYPE",
+            "dtype": "object",
+            "total_count": 7,
+            "non_null_count": 0,
+            "null_count": 7,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "EFF_DATE",
+            "dtype": "datetime64[ms]",
+            "total_count": 7,
+            "non_null_count": 0,
+            "null_count": 7,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "datetime"
+          },
+          {
+            "name": "AUTHTYPE",
+            "dtype": "object",
+            "total_count": 7,
+            "non_null_count": 0,
+            "null_count": 7,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "DOCU",
+            "dtype": "object",
+            "total_count": 7,
+            "non_null_count": 0,
+            "null_count": 7,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "FORM_ID",
+            "dtype": "object",
+            "total_count": 7,
+            "non_null_count": 0,
+            "null_count": 7,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "AREA",
+            "dtype": "float64",
+            "total_count": 7,
+            "non_null_count": 0,
+            "null_count": 7,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "other"
+          },
+          {
+            "name": "RELATE",
+            "dtype": "object",
+            "total_count": 7,
+            "non_null_count": 0,
+            "null_count": 7,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "JUSTIFY",
+            "dtype": "object",
+            "total_count": 7,
+            "non_null_count": 0,
+            "null_count": 7,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "NAME",
+            "dtype": "object",
+            "total_count": 7,
+            "non_null_count": 7,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 7,
+            "sample_values": [
+              "Lincoln",
+              "Tillamook",
+              "Coos",
+              "Douglas",
+              "Lane"
+            ],
+            "all_unique_values": [
+              "Lincoln",
+              "Tillamook",
+              "Coos",
+              "Douglas",
+              "Lane",
+              "Clatsop",
+              "Curry"
+            ],
+            "data_category": "text",
+            "min_length": 4,
+            "max_length": 9,
+            "avg_length": 6.142857142857143,
+            "value_frequency": {
+              "Lincoln": 1,
+              "Tillamook": 1,
+              "Coos": 1,
+              "Douglas": 1,
+              "Lane": 1,
+              "Clatsop": 1,
+              "Curry": 1
+            }
+          },
+          {
+            "name": "VINTAGE",
+            "dtype": "object",
+            "total_count": 7,
+            "non_null_count": 0,
+            "null_count": 7,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          }
+        ]
+      },
+      "data_quality": {
+        "issues_found": 1,
+        "issues": [
+          "63 null values across all attributes"
+        ],
+        "overall_quality": "Fair"
+      },
+      "census_analysis": {
+        "data_type": "US Census County Data",
+        "states_included": [
+          "41"
+        ],
+        "counties_count": 7,
+        "fips_codes": [
+          "41041",
+          "41057",
+          "41011",
+          "41019",
+          "41039",
+          "41007",
+          "41015"
+        ],
+        "county_names": [
+          "Clatsop",
+          "Coos",
+          "Curry",
+          "Douglas",
+          "Lane",
+          "Lincoln",
+          "Tillamook"
+        ]
+      },
+      "status": "Successfully analyzed"
+    },
+    "inland": {
+      "filepath": "0. shapefiles\\inland_or.shp",
+      "filename": "inland_or.shp",
+      "file_size_mb": 0.43,
+      "basic_info": {
+        "feature_count": 5,
+        "is_empty": false,
+        "column_count": 19,
+        "data_columns": 18
+      },
+      "crs_info": {
+        "crs_string": "EPSG:4269",
+        "crs_name": "NAD83",
+        "is_geographic": true,
+        "is_projected": false,
+        "epsg_code": 4269,
+        "units": "degrees"
+      },
+      "geometry_analysis": {
+        "geometry_types": {
+          "Polygon": 5
+        },
+        "primary_type": "Polygon",
+        "valid_geometries": 5,
+        "invalid_geometries": 0,
+        "percent_valid": 100.0,
+        "null_geometries": 0,
+        "area_stats_sq_degrees": {
+          "min": 0.1387602018955006,
+          "max": 0.5583947706425018,
+          "mean": 0.3134669728971005,
+          "median": 0.2070181306375007,
+          "total": 1.5673348644855025
+        },
+        "area_stats_approx_km2": {
+          "min": 1709.6644475544629,
+          "max": 6879.981969086264,
+          "mean": 3862.226573065175,
+          "total": 19311.132865325875
+        },
+        "bounding_box": {
+          "west": -124.041983,
+          "south": 41.995094,
+          "east": -121.651394,
+          "north": 46.188979,
+          "width_degrees": 2.3905890000000056,
+          "height_degrees": 4.193885000000002
+        },
+        "sample_geometry": "POLYGON ((-123.455686 44.280647, -123.456107 44.280655, -123.456422 44.28067, -123.461572 44.280844, -123.46407 44.280928, -123.465542 44.280976, -..."
+      },
+      "attribute_analysis": {
+        "field_count": 18,
+        "field_names": [
+          "STATEFP",
+          "COUNTYFP",
+          "BASID",
+          "COUNTYNS",
+          "NAMELSAD",
+          "LSAD",
+          "FUNCSTAT",
+          "CLASSFP",
+          "CHNG_TYPE",
+          "EFF_DATE",
+          "AUTHTYPE",
+          "DOCU",
+          "FORM_ID",
+          "AREA",
+          "RELATE",
+          "JUSTIFY",
+          "NAME",
+          "VINTAGE"
+        ],
+        "fields": [
+          {
+            "name": "STATEFP",
+            "dtype": "object",
+            "total_count": 5,
+            "non_null_count": 5,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "41",
+              "41",
+              "41",
+              "41",
+              "41"
+            ],
+            "all_unique_values": [
+              "41"
+            ],
+            "data_category": "text",
+            "min_length": 2,
+            "max_length": 2,
+            "avg_length": 2.0,
+            "value_frequency": {
+              "41": 5
+            }
+          },
+          {
+            "name": "COUNTYFP",
+            "dtype": "object",
+            "total_count": 5,
+            "non_null_count": 5,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 5,
+            "sample_values": [
+              "003",
+              "033",
+              "009",
+              "051",
+              "005"
+            ],
+            "all_unique_values": [
+              "003",
+              "033",
+              "009",
+              "051",
+              "005"
+            ],
+            "data_category": "text",
+            "min_length": 3,
+            "max_length": 3,
+            "avg_length": 3.0,
+            "value_frequency": {
+              "003": 1,
+              "033": 1,
+              "009": 1,
+              "051": 1,
+              "005": 1
+            }
+          },
+          {
+            "name": "BASID",
+            "dtype": "object",
+            "total_count": 5,
+            "non_null_count": 5,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 5,
+            "sample_values": [
+              "24100300000",
+              "24103300000",
+              "24100900000",
+              "24105100000",
+              "24100500000"
+            ],
+            "all_unique_values": [
+              "24100300000",
+              "24103300000",
+              "24100900000",
+              "24105100000",
+              "24100500000"
+            ],
+            "data_category": "text",
+            "min_length": 11,
+            "max_length": 11,
+            "avg_length": 11.0,
+            "value_frequency": {
+              "24100300000": 1,
+              "24103300000": 1,
+              "24100900000": 1,
+              "24105100000": 1,
+              "24100500000": 1
+            }
+          },
+          {
+            "name": "COUNTYNS",
+            "dtype": "object",
+            "total_count": 5,
+            "non_null_count": 5,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 5,
+            "sample_values": [
+              "01155126",
+              "01155133",
+              "01135847",
+              "01135861",
+              "01155127"
+            ],
+            "all_unique_values": [
+              "01155126",
+              "01155133",
+              "01135847",
+              "01135861",
+              "01155127"
+            ],
+            "data_category": "text",
+            "min_length": 8,
+            "max_length": 8,
+            "avg_length": 8.0,
+            "value_frequency": {
+              "01155126": 1,
+              "01155133": 1,
+              "01135847": 1,
+              "01135861": 1,
+              "01155127": 1
+            }
+          },
+          {
+            "name": "NAMELSAD",
+            "dtype": "object",
+            "total_count": 5,
+            "non_null_count": 5,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 5,
+            "sample_values": [
+              "Benton County",
+              "Josephine County",
+              "Columbia County",
+              "Multnomah County",
+              "Clackamas County"
+            ],
+            "all_unique_values": [
+              "Benton County",
+              "Josephine County",
+              "Columbia County",
+              "Multnomah County",
+              "Clackamas County"
+            ],
+            "data_category": "text",
+            "min_length": 13,
+            "max_length": 16,
+            "avg_length": 15.2,
+            "value_frequency": {
+              "Benton County": 1,
+              "Josephine County": 1,
+              "Columbia County": 1,
+              "Multnomah County": 1,
+              "Clackamas County": 1
+            }
+          },
+          {
+            "name": "LSAD",
+            "dtype": "object",
+            "total_count": 5,
+            "non_null_count": 5,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "06",
+              "06",
+              "06",
+              "06",
+              "06"
+            ],
+            "all_unique_values": [
+              "06"
+            ],
+            "data_category": "text",
+            "min_length": 2,
+            "max_length": 2,
+            "avg_length": 2.0,
+            "value_frequency": {
+              "06": 5
+            }
+          },
+          {
+            "name": "FUNCSTAT",
+            "dtype": "object",
+            "total_count": 5,
+            "non_null_count": 5,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "A",
+              "A",
+              "A",
+              "A",
+              "A"
+            ],
+            "all_unique_values": [
+              "A"
+            ],
+            "data_category": "text",
+            "min_length": 1,
+            "max_length": 1,
+            "avg_length": 1.0,
+            "value_frequency": {
+              "A": 5
+            }
+          },
+          {
+            "name": "CLASSFP",
+            "dtype": "object",
+            "total_count": 5,
+            "non_null_count": 5,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "H1",
+              "H1",
+              "H1",
+              "H1",
+              "H1"
+            ],
+            "all_unique_values": [
+              "H1"
+            ],
+            "data_category": "text",
+            "min_length": 2,
+            "max_length": 2,
+            "avg_length": 2.0,
+            "value_frequency": {
+              "H1": 5
+            }
+          },
+          {
+            "name": "CHNG_TYPE",
+            "dtype": "object",
+            "total_count": 5,
+            "non_null_count": 0,
+            "null_count": 5,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "EFF_DATE",
+            "dtype": "datetime64[ms]",
+            "total_count": 5,
+            "non_null_count": 0,
+            "null_count": 5,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "datetime"
+          },
+          {
+            "name": "AUTHTYPE",
+            "dtype": "object",
+            "total_count": 5,
+            "non_null_count": 0,
+            "null_count": 5,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "DOCU",
+            "dtype": "object",
+            "total_count": 5,
+            "non_null_count": 0,
+            "null_count": 5,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "FORM_ID",
+            "dtype": "object",
+            "total_count": 5,
+            "non_null_count": 0,
+            "null_count": 5,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "AREA",
+            "dtype": "float64",
+            "total_count": 5,
+            "non_null_count": 0,
+            "null_count": 5,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "other"
+          },
+          {
+            "name": "RELATE",
+            "dtype": "object",
+            "total_count": 5,
+            "non_null_count": 0,
+            "null_count": 5,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "JUSTIFY",
+            "dtype": "object",
+            "total_count": 5,
+            "non_null_count": 0,
+            "null_count": 5,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "NAME",
+            "dtype": "object",
+            "total_count": 5,
+            "non_null_count": 5,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 5,
+            "sample_values": [
+              "Benton",
+              "Josephine",
+              "Columbia",
+              "Multnomah",
+              "Clackamas"
+            ],
+            "all_unique_values": [
+              "Benton",
+              "Josephine",
+              "Columbia",
+              "Multnomah",
+              "Clackamas"
+            ],
+            "data_category": "text",
+            "min_length": 6,
+            "max_length": 9,
+            "avg_length": 8.2,
+            "value_frequency": {
+              "Benton": 1,
+              "Josephine": 1,
+              "Columbia": 1,
+              "Multnomah": 1,
+              "Clackamas": 1
+            }
+          },
+          {
+            "name": "VINTAGE",
+            "dtype": "object",
+            "total_count": 5,
+            "non_null_count": 0,
+            "null_count": 5,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          }
+        ]
+      },
+      "data_quality": {
+        "issues_found": 1,
+        "issues": [
+          "45 null values across all attributes"
+        ],
+        "overall_quality": "Fair"
+      },
+      "census_analysis": {
+        "data_type": "US Census County Data",
+        "states_included": [
+          "41"
+        ],
+        "counties_count": 5,
+        "fips_codes": [
+          "41003",
+          "41033",
+          "41009",
+          "41051",
+          "41005"
+        ],
+        "county_names": [
+          "Benton",
+          "Clackamas",
+          "Columbia",
+          "Josephine",
+          "Multnomah"
+        ]
+      },
+      "status": "Successfully analyzed"
+    }
+  },
+  "wa": {
+    "shore": {
+      "filepath": "0. shapefiles\\shore_wa.shp",
+      "filename": "shore_wa.shp",
+      "file_size_mb": 0.62,
+      "basic_info": {
+        "feature_count": 15,
+        "is_empty": false,
+        "column_count": 19,
+        "data_columns": 18
+      },
+      "crs_info": {
+        "crs_string": "EPSG:4269",
+        "crs_name": "NAD83",
+        "is_geographic": true,
+        "is_projected": false,
+        "epsg_code": 4269,
+        "units": "degrees"
+      },
+      "geometry_analysis": {
+        "geometry_types": {
+          "Polygon": 15
+        },
+        "primary_type": "Polygon",
+        "valid_geometries": 15,
+        "invalid_geometries": 0,
+        "percent_valid": 100.0,
+        "null_geometries": 0,
+        "area_stats_sq_degrees": {
+          "min": 0.08669218561550003,
+          "max": 0.8348649044004997,
+          "mean": 0.4735077060701999,
+          "median": 0.553442632722998,
+          "total": 7.102615591052998
+        },
+        "area_stats_approx_km2": {
+          "min": 1068.1344189685758,
+          "max": 10286.370487118556,
+          "mean": 5834.088446490932,
+          "total": 87511.32669736398
+        },
+        "bounding_box": {
+          "west": -124.848974,
+          "south": 46.144532,
+          "east": -120.655857,
+          "north": 49.002439,
+          "width_degrees": 4.193117000000001,
+          "height_degrees": 2.8579070000000044
+        },
+        "sample_geometry": "POLYGON ((-122.000346 47.77539, -121.998519 47.775382, -121.99618 47.77537, -121.991775 47.775349, -121.985284 47.775578, -121.985025 47.775588, -1..."
+      },
+      "attribute_analysis": {
+        "field_count": 18,
+        "field_names": [
+          "STATEFP",
+          "COUNTYFP",
+          "BASID",
+          "COUNTYNS",
+          "NAMELSAD",
+          "LSAD",
+          "FUNCSTAT",
+          "CLASSFP",
+          "CHNG_TYPE",
+          "EFF_DATE",
+          "AUTHTYPE",
+          "DOCU",
+          "FORM_ID",
+          "AREA",
+          "RELATE",
+          "JUSTIFY",
+          "NAME",
+          "VINTAGE"
+        ],
+        "fields": [
+          {
+            "name": "STATEFP",
+            "dtype": "object",
+            "total_count": 15,
+            "non_null_count": 15,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "53",
+              "53",
+              "53",
+              "53",
+              "53"
+            ],
+            "all_unique_values": [
+              "53"
+            ],
+            "data_category": "text",
+            "min_length": 2,
+            "max_length": 2,
+            "avg_length": 2.0,
+            "value_frequency": {
+              "53": 15
+            }
+          },
+          {
+            "name": "COUNTYFP",
+            "dtype": "object",
+            "total_count": 15,
+            "non_null_count": 15,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 15,
+            "sample_values": [
+              "033",
+              "027",
+              "073",
+              "053",
+              "049"
+            ],
+            "data_category": "text",
+            "min_length": 3,
+            "max_length": 3,
+            "avg_length": 3.0,
+            "value_frequency": {
+              "033": 1,
+              "027": 1,
+              "073": 1,
+              "053": 1,
+              "049": 1,
+              "067": 1,
+              "029": 1,
+              "055": 1,
+              "061": 1,
+              "031": 1
+            }
+          },
+          {
+            "name": "BASID",
+            "dtype": "object",
+            "total_count": 15,
+            "non_null_count": 15,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 15,
+            "sample_values": [
+              "25303300000",
+              "25302700000",
+              "25307300000",
+              "25305300000",
+              "25304900000"
+            ],
+            "data_category": "text",
+            "min_length": 11,
+            "max_length": 11,
+            "avg_length": 11.0,
+            "value_frequency": {
+              "25303300000": 1,
+              "25302700000": 1,
+              "25307300000": 1,
+              "25305300000": 1,
+              "25304900000": 1,
+              "25306700000": 1,
+              "25302900000": 1,
+              "25305500000": 1,
+              "25306100000": 1,
+              "25303100000": 1
+            }
+          },
+          {
+            "name": "COUNTYNS",
+            "dtype": "object",
+            "total_count": 15,
+            "non_null_count": 15,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 15,
+            "sample_values": [
+              "01531933",
+              "01531823",
+              "01529224",
+              "01529159",
+              "01513274"
+            ],
+            "data_category": "text",
+            "min_length": 8,
+            "max_length": 8,
+            "avg_length": 8.0,
+            "value_frequency": {
+              "01531933": 1,
+              "01531823": 1,
+              "01529224": 1,
+              "01529159": 1,
+              "01513274": 1,
+              "01529226": 1,
+              "01513272": 1,
+              "01531931": 1,
+              "01529222": 1,
+              "01531936": 1
+            }
+          },
+          {
+            "name": "NAMELSAD",
+            "dtype": "object",
+            "total_count": 15,
+            "non_null_count": 15,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 15,
+            "sample_values": [
+              "King County",
+              "Grays Harbor County",
+              "Whatcom County",
+              "Pierce County",
+              "Pacific County"
+            ],
+            "data_category": "text",
+            "min_length": 11,
+            "max_length": 19,
+            "avg_length": 14.266666666666667,
+            "value_frequency": {
+              "King County": 1,
+              "Grays Harbor County": 1,
+              "Whatcom County": 1,
+              "Pierce County": 1,
+              "Pacific County": 1,
+              "Thurston County": 1,
+              "Island County": 1,
+              "San Juan County": 1,
+              "Snohomish County": 1,
+              "Jefferson County": 1
+            }
+          },
+          {
+            "name": "LSAD",
+            "dtype": "object",
+            "total_count": 15,
+            "non_null_count": 15,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "06",
+              "06",
+              "06",
+              "06",
+              "06"
+            ],
+            "all_unique_values": [
+              "06"
+            ],
+            "data_category": "text",
+            "min_length": 2,
+            "max_length": 2,
+            "avg_length": 2.0,
+            "value_frequency": {
+              "06": 15
+            }
+          },
+          {
+            "name": "FUNCSTAT",
+            "dtype": "object",
+            "total_count": 15,
+            "non_null_count": 15,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "A",
+              "A",
+              "A",
+              "A",
+              "A"
+            ],
+            "all_unique_values": [
+              "A"
+            ],
+            "data_category": "text",
+            "min_length": 1,
+            "max_length": 1,
+            "avg_length": 1.0,
+            "value_frequency": {
+              "A": 15
+            }
+          },
+          {
+            "name": "CLASSFP",
+            "dtype": "object",
+            "total_count": 15,
+            "non_null_count": 15,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "H1",
+              "H1",
+              "H1",
+              "H1",
+              "H1"
+            ],
+            "all_unique_values": [
+              "H1"
+            ],
+            "data_category": "text",
+            "min_length": 2,
+            "max_length": 2,
+            "avg_length": 2.0,
+            "value_frequency": {
+              "H1": 15
+            }
+          },
+          {
+            "name": "CHNG_TYPE",
+            "dtype": "object",
+            "total_count": 15,
+            "non_null_count": 0,
+            "null_count": 15,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "EFF_DATE",
+            "dtype": "datetime64[ms]",
+            "total_count": 15,
+            "non_null_count": 0,
+            "null_count": 15,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "datetime"
+          },
+          {
+            "name": "AUTHTYPE",
+            "dtype": "object",
+            "total_count": 15,
+            "non_null_count": 0,
+            "null_count": 15,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "DOCU",
+            "dtype": "object",
+            "total_count": 15,
+            "non_null_count": 0,
+            "null_count": 15,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "FORM_ID",
+            "dtype": "object",
+            "total_count": 15,
+            "non_null_count": 0,
+            "null_count": 15,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "AREA",
+            "dtype": "float64",
+            "total_count": 15,
+            "non_null_count": 0,
+            "null_count": 15,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "other"
+          },
+          {
+            "name": "RELATE",
+            "dtype": "object",
+            "total_count": 15,
+            "non_null_count": 0,
+            "null_count": 15,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "JUSTIFY",
+            "dtype": "object",
+            "total_count": 15,
+            "non_null_count": 0,
+            "null_count": 15,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "NAME",
+            "dtype": "object",
+            "total_count": 15,
+            "non_null_count": 15,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 15,
+            "sample_values": [
+              "King",
+              "Grays Harbor",
+              "Whatcom",
+              "Pierce",
+              "Pacific"
+            ],
+            "data_category": "text",
+            "min_length": 4,
+            "max_length": 12,
+            "avg_length": 7.266666666666667,
+            "value_frequency": {
+              "King": 1,
+              "Grays Harbor": 1,
+              "Whatcom": 1,
+              "Pierce": 1,
+              "Pacific": 1,
+              "Thurston": 1,
+              "Island": 1,
+              "San Juan": 1,
+              "Snohomish": 1,
+              "Jefferson": 1
+            }
+          },
+          {
+            "name": "VINTAGE",
+            "dtype": "object",
+            "total_count": 15,
+            "non_null_count": 0,
+            "null_count": 15,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          }
+        ]
+      },
+      "data_quality": {
+        "issues_found": 1,
+        "issues": [
+          "135 null values across all attributes"
+        ],
+        "overall_quality": "Fair"
+      },
+      "census_analysis": {
+        "data_type": "US Census County Data",
+        "states_included": [
+          "53"
+        ],
+        "counties_count": 15,
+        "fips_codes": [
+          "53033",
+          "53027",
+          "53073",
+          "53053",
+          "53049",
+          "53067",
+          "53029",
+          "53055",
+          "53061",
+          "53031"
+        ],
+        "county_names": [
+          "Clallam",
+          "Grays Harbor",
+          "Island",
+          "Jefferson",
+          "King",
+          "Kitsap",
+          "Mason",
+          "Pacific",
+          "Pierce",
+          "San Juan",
+          "Skagit",
+          "Snohomish",
+          "Thurston",
+          "Wahkiakum",
+          "Whatcom"
+        ]
+      },
+      "status": "Successfully analyzed"
+    },
+    "inland": {
+      "filepath": "0. shapefiles\\inland_wa.shp",
+      "filename": "inland_wa.shp",
+      "file_size_mb": 0.13,
+      "basic_info": {
+        "feature_count": 4,
+        "is_empty": false,
+        "column_count": 19,
+        "data_columns": 18
+      },
+      "crs_info": {
+        "crs_string": "EPSG:4269",
+        "crs_name": "NAD83",
+        "is_geographic": true,
+        "is_projected": false,
+        "epsg_code": 4269,
+        "units": "degrees"
+      },
+      "geometry_analysis": {
+        "geometry_types": {
+          "Polygon": 4
+        },
+        "primary_type": "Polygon",
+        "valid_geometries": 4,
+        "invalid_geometries": 0,
+        "percent_valid": 100.0,
+        "null_geometries": 0,
+        "area_stats_sq_degrees": {
+          "min": 0.19643641947999976,
+          "max": 0.7405409447319996,
+          "mean": 0.4491582322146246,
+          "median": 0.4298277823232496,
+          "total": 1.7966329288584983
+        },
+        "area_stats_approx_km2": {
+          "min": 2420.2931244130773,
+          "max": 9124.204980042967,
+          "mean": 5534.07857911639,
+          "total": 22136.31431646556
+        },
+        "bounding_box": {
+          "west": -123.372706,
+          "south": 45.543541,
+          "east": -121.353179,
+          "north": 46.794427,
+          "width_degrees": 2.0195269999999965,
+          "height_degrees": 1.2508860000000013
+        },
+        "sample_geometry": "POLYGON ((-123.218311 46.370038, -123.218255 46.374806, -123.21825 46.375138, -123.218224 46.377193, -123.218197 46.378029, -123.21797 46.384996, -..."
+      },
+      "attribute_analysis": {
+        "field_count": 18,
+        "field_names": [
+          "STATEFP",
+          "COUNTYFP",
+          "BASID",
+          "COUNTYNS",
+          "NAMELSAD",
+          "LSAD",
+          "FUNCSTAT",
+          "CLASSFP",
+          "CHNG_TYPE",
+          "EFF_DATE",
+          "AUTHTYPE",
+          "DOCU",
+          "FORM_ID",
+          "AREA",
+          "RELATE",
+          "JUSTIFY",
+          "NAME",
+          "VINTAGE"
+        ],
+        "fields": [
+          {
+            "name": "STATEFP",
+            "dtype": "object",
+            "total_count": 4,
+            "non_null_count": 4,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "53",
+              "53",
+              "53",
+              "53"
+            ],
+            "all_unique_values": [
+              "53"
+            ],
+            "data_category": "text",
+            "min_length": 2,
+            "max_length": 2,
+            "avg_length": 2.0,
+            "value_frequency": {
+              "53": 4
+            }
+          },
+          {
+            "name": "COUNTYFP",
+            "dtype": "object",
+            "total_count": 4,
+            "non_null_count": 4,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 4,
+            "sample_values": [
+              "015",
+              "011",
+              "041",
+              "059"
+            ],
+            "all_unique_values": [
+              "015",
+              "011",
+              "041",
+              "059"
+            ],
+            "data_category": "text",
+            "min_length": 3,
+            "max_length": 3,
+            "avg_length": 3.0,
+            "value_frequency": {
+              "015": 1,
+              "011": 1,
+              "041": 1,
+              "059": 1
+            }
+          },
+          {
+            "name": "BASID",
+            "dtype": "object",
+            "total_count": 4,
+            "non_null_count": 4,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 4,
+            "sample_values": [
+              "25301500000",
+              "25301100000",
+              "25304100000",
+              "25305900000"
+            ],
+            "all_unique_values": [
+              "25301500000",
+              "25301100000",
+              "25304100000",
+              "25305900000"
+            ],
+            "data_category": "text",
+            "min_length": 11,
+            "max_length": 11,
+            "avg_length": 11.0,
+            "value_frequency": {
+              "25301500000": 1,
+              "25301100000": 1,
+              "25304100000": 1,
+              "25305900000": 1
+            }
+          },
+          {
+            "name": "COUNTYNS",
+            "dtype": "object",
+            "total_count": 4,
+            "non_null_count": 4,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 4,
+            "sample_values": [
+              "01529156",
+              "01531820",
+              "01531927",
+              "01529220"
+            ],
+            "all_unique_values": [
+              "01529156",
+              "01531820",
+              "01531927",
+              "01529220"
+            ],
+            "data_category": "text",
+            "min_length": 8,
+            "max_length": 8,
+            "avg_length": 8.0,
+            "value_frequency": {
+              "01529156": 1,
+              "01531820": 1,
+              "01531927": 1,
+              "01529220": 1
+            }
+          },
+          {
+            "name": "NAMELSAD",
+            "dtype": "object",
+            "total_count": 4,
+            "non_null_count": 4,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 4,
+            "sample_values": [
+              "Cowlitz County",
+              "Clark County",
+              "Lewis County",
+              "Skamania County"
+            ],
+            "all_unique_values": [
+              "Cowlitz County",
+              "Clark County",
+              "Lewis County",
+              "Skamania County"
+            ],
+            "data_category": "text",
+            "min_length": 12,
+            "max_length": 15,
+            "avg_length": 13.25,
+            "value_frequency": {
+              "Cowlitz County": 1,
+              "Clark County": 1,
+              "Lewis County": 1,
+              "Skamania County": 1
+            }
+          },
+          {
+            "name": "LSAD",
+            "dtype": "object",
+            "total_count": 4,
+            "non_null_count": 4,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "06",
+              "06",
+              "06",
+              "06"
+            ],
+            "all_unique_values": [
+              "06"
+            ],
+            "data_category": "text",
+            "min_length": 2,
+            "max_length": 2,
+            "avg_length": 2.0,
+            "value_frequency": {
+              "06": 4
+            }
+          },
+          {
+            "name": "FUNCSTAT",
+            "dtype": "object",
+            "total_count": 4,
+            "non_null_count": 4,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "A",
+              "A",
+              "A",
+              "A"
+            ],
+            "all_unique_values": [
+              "A"
+            ],
+            "data_category": "text",
+            "min_length": 1,
+            "max_length": 1,
+            "avg_length": 1.0,
+            "value_frequency": {
+              "A": 4
+            }
+          },
+          {
+            "name": "CLASSFP",
+            "dtype": "object",
+            "total_count": 4,
+            "non_null_count": 4,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "H1",
+              "H1",
+              "H1",
+              "H1"
+            ],
+            "all_unique_values": [
+              "H1"
+            ],
+            "data_category": "text",
+            "min_length": 2,
+            "max_length": 2,
+            "avg_length": 2.0,
+            "value_frequency": {
+              "H1": 4
+            }
+          },
+          {
+            "name": "CHNG_TYPE",
+            "dtype": "object",
+            "total_count": 4,
+            "non_null_count": 0,
+            "null_count": 4,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "EFF_DATE",
+            "dtype": "datetime64[ms]",
+            "total_count": 4,
+            "non_null_count": 0,
+            "null_count": 4,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "datetime"
+          },
+          {
+            "name": "AUTHTYPE",
+            "dtype": "object",
+            "total_count": 4,
+            "non_null_count": 0,
+            "null_count": 4,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "DOCU",
+            "dtype": "object",
+            "total_count": 4,
+            "non_null_count": 0,
+            "null_count": 4,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "FORM_ID",
+            "dtype": "object",
+            "total_count": 4,
+            "non_null_count": 0,
+            "null_count": 4,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "AREA",
+            "dtype": "float64",
+            "total_count": 4,
+            "non_null_count": 0,
+            "null_count": 4,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "other"
+          },
+          {
+            "name": "RELATE",
+            "dtype": "object",
+            "total_count": 4,
+            "non_null_count": 0,
+            "null_count": 4,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "JUSTIFY",
+            "dtype": "object",
+            "total_count": 4,
+            "non_null_count": 0,
+            "null_count": 4,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          },
+          {
+            "name": "NAME",
+            "dtype": "object",
+            "total_count": 4,
+            "non_null_count": 4,
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "unique_count": 4,
+            "sample_values": [
+              "Cowlitz",
+              "Clark",
+              "Lewis",
+              "Skamania"
+            ],
+            "all_unique_values": [
+              "Cowlitz",
+              "Clark",
+              "Lewis",
+              "Skamania"
+            ],
+            "data_category": "text",
+            "min_length": 5,
+            "max_length": 8,
+            "avg_length": 6.25,
+            "value_frequency": {
+              "Cowlitz": 1,
+              "Clark": 1,
+              "Lewis": 1,
+              "Skamania": 1
+            }
+          },
+          {
+            "name": "VINTAGE",
+            "dtype": "object",
+            "total_count": 4,
+            "non_null_count": 0,
+            "null_count": 4,
+            "null_percentage": 100.0,
+            "unique_count": 0,
+            "data_category": "text"
+          }
+        ]
+      },
+      "data_quality": {
+        "issues_found": 1,
+        "issues": [
+          "36 null values across all attributes"
+        ],
+        "overall_quality": "Fair"
+      },
+      "census_analysis": {
+        "data_type": "US Census County Data",
+        "states_included": [
+          "53"
+        ],
+        "counties_count": 4,
+        "fips_codes": [
+          "53015",
+          "53011",
+          "53041",
+          "53059"
+        ],
+        "county_names": [
+          "Clark",
+          "Cowlitz",
+          "Lewis",
+          "Skamania"
+        ]
+      },
+      "status": "Successfully analyzed"
+    }
+  }
+}

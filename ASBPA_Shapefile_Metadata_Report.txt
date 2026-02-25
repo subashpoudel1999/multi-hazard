@@ -1,0 +1,30 @@
+================================================================================
+ASBPA SHAPEFILE METADATA ANALYSIS REPORT
+================================================================================
+
+STATE: CA
+--------------------------------------------------
+
+📁 SHORE FILE: shore_ca.shp
+   ❌ ERROR: Component rings have coordinate sequences, but the polygon does not
+
+📁 INLAND FILE: inland_ca.shp
+   ❌ ERROR: Component rings have coordinate sequences, but the polygon does not
+
+STATE: OR
+--------------------------------------------------
+
+📁 SHORE FILE: shore_or.shp
+   ❌ ERROR: Component rings have coordinate sequences, but the polygon does not
+
+📁 INLAND FILE: inland_or.shp
+   ❌ ERROR: Component rings have coordinate sequences, but the polygon does not
+
+STATE: WA
+--------------------------------------------------
+
+📁 SHORE FILE: shore_wa.shp
+   ❌ ERROR: Component rings have coordinate sequences, but the polygon does not
+
+📁 INLAND FILE: inland_wa.shp
+   ❌ ERROR: Component rings have coordinate sequences, but the polygon does not

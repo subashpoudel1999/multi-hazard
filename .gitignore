@@ -1,0 +1,96 @@
+# ── Raw parameter raster folders (too large for git) ──────────────────────
+a1_sea_level_rise_trend/
+a2_maximum_of_maximum/
+a3_max_water_above_mhhw/
+a4_annual_high_tide_flood_days/
+a5_100yr_flood_data/
+a6_coastal_erosion_rate/
+a7_vertical_land_motion/
+a8_post_wildfire_debris_flow/
+a9_max_precipitation/
+a10_t95_threshold/
+a11_t95_avg/
+a12_t5_threshold/
+a13_t5_avg/
+a14_wind_95_threshold/
+a15_wind_avg_extreme/
+b_1_land_percentage/
+b_2_population_density/
+b_3_road_density/
+b_4_residential_area_ra/
+b_5_agriculture_area_aa/
+b_6_natural_veg_naa/
+b_7_wetlands_area_wa/
+b_8_water_bodies_wba/
+b_9_prj_lecz/
+b_10_presence_of_power_plants/
+b_11_presence_of_aerodromes/
+b_12_presence_of_principal_port/
+c_1_population_below_5/
+c_2_population_above_65/
+c_3_road_density_in_lecz/
+c_4_power_plants_in_lecz/
+c_5_aerodromes_in_lecz/
+c_6_emergency_shelters_in_lecz/
+c_7_pct_ra_in_lecz/
+c_8_pct_aa_in_lecz/
+c_9_pct_nva_in_lecz/
+c_10_pct_wa_in_lecz/
+c1&2_population/
+d_1_higher_education_percentage/
+d_1_higher_education_population/
+d_2_median_family_income_rasters/
+d_3_emergency_shelters/
+d_4_open_area/
+d_5_economically_active_population/
+d_6_pct_wba_in_lecz/
+d_7_pct_oa_in_lecz/
+
+# ── Large data/working folders ─────────────────────────────────────────────
+0_all_counties_mhri/
+0. shapefiles/
+0. diagrams/
+0.all_hazard/
+0_calibration/
+0_calibration_analysis/
+0_calibration_normalized_rasters/
+0_census_tract/
+0_city_tract_figures/
+0_complete_mhri/
+0_county_heatmap/
+0_county_heatmap_10counties/
+0_county_heatmap_10counties_final/
+0_county_heatmap_filtered/
+0_MHRI_Score_TIfs/
+mhri_ca/
+QGis Folder/
+cache/
+(outdated)b_1_land_percentage/
+
+# ── Large standalone files ─────────────────────────────────────────────────
+*.tif
+*.tif.aux.xml
+Annual_NLCD_LndCov_2023_CU_C1V0.tif
+pacific_coast_master_1km_epsg5070.tif
+dem_visualization.png
+temp.zip
+
+# ── Jupyter notebooks (raw analysis — not needed for app) ─────────────────
+*.ipynb
+
+# ── Python cache ───────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# ── Flutter / Dart build artifacts ────────────────────────────────────────
+asbpa_dashboard/build/
+asbpa_dashboard/.dart_tool/
+asbpa_dashboard/.flutter-plugins
+asbpa_dashboard/.flutter-plugins-dependencies
+
+# ── OS / IDE ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,61 @@
+county,state,county_pixels,lecz_pixels,phase1_pixels,phase2_pixels,total_value_pixels,has_lecz,processing_time,file
+Humboldt,CA,9641,468,391,190,581,True,6.567565679550171,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\Humboldt_slr_trend_lecz.tif
+Orange,CA,2209,208,144,78,222,True,1.467925786972046,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\Orange_slr_trend_lecz.tif
+Monterey,CA,8943,204,248,122,370,True,5.764873504638672,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\Monterey_slr_trend_lecz.tif
+Ventura,CA,5018,175,162,75,237,True,2.8661646842956543,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\Ventura_slr_trend_lecz.tif
+Marin,CA,1566,372,393,131,524,True,1.2529919147491455,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\Marin_slr_trend_lecz.tif
+Alameda,CA,2104,366,169,201,370,True,1.7299716472625732,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\Alameda_slr_trend_lecz.tif
+Mendocino,CA,9433,148,176,80,256,True,5.59004020690918,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\Mendocino_slr_trend_lecz.tif
+San Mateo,CA,1314,217,206,85,291,True,1.0544965267181396,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\San_Mateo_slr_trend_lecz.tif
+San Luis Obispo,CA,8949,103,198,18,216,True,5.237488269805908,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\San_Luis_Obispo_slr_trend_lecz.tif
+San Diego,CA,11297,329,249,120,369,True,6.6357197761535645,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\San_Diego_slr_trend_lecz.tif
+Los Angeles,CA,11019,273,412,78,490,True,6.31812858581543,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\Los_Angeles_slr_trend_lecz.tif
+Contra Costa,CA,2065,484,282,228,510,True,1.5574235916137695,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\Contra_Costa_slr_trend_lecz.tif
+Del Norte,CA,2805,144,126,73,199,True,1.7140114307403564,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\Del_Norte_slr_trend_lecz.tif
+Santa Barbara,CA,7514,184,439,51,490,True,4.363915681838989,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\Santa_Barbara_slr_trend_lecz.tif
+San Francisco,CA,170,63,63,18,81,True,0.1341254711151123,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\San_Francisco_slr_trend_lecz.tif
+Sonoma,CA,4333,238,204,123,327,True,2.9577510356903076,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\Sonoma_slr_trend_lecz.tif
+Solano,CA,2368,839,467,378,845,True,2.729121685028076,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\Solano_slr_trend_lecz.tif
+Napa,CA,2185,118,76,42,118,True,1.4703607559204102,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\Napa_slr_trend_lecz.tif
+Santa Cruz,CA,1289,74,79,29,108,True,0.7303228378295898,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\Santa_Cruz_slr_trend_lecz.tif
+Santa Clara,CA,3565,138,49,89,138,True,2.253000020980835,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\Santa_Clara_slr_trend_lecz.tif
+San Joaquin,CA,3870,1198,348,850,1198,True,3.346923351287842,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\San_Joaquin_slr_trend_lecz.tif
+Trinity,CA,8675,0,0,0,0,False,0.46499109268188477,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\Trinity_slr_trend_lecz.tif
+San Bernardino,CA,52679,12,0,0,0,True,0.43567776679992676,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\San_Bernardino_slr_trend_lecz.tif
+Yolo,CA,2834,500,235,370,605,True,2.086448907852173,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\Yolo_slr_trend_lecz.tif
+Siskiyou,CA,16834,0,0,0,0,False,1.0035185813903809,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\Siskiyou_slr_trend_lecz.tif
+San Benito,CA,3817,0,0,0,0,False,0.09128451347351074,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\San_Benito_slr_trend_lecz.tif
+Sutter,CA,1727,3,138,2,140,True,1.087270975112915,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\Sutter_slr_trend_lecz.tif
+Sacramento,CA,2739,759,338,467,805,True,2.296769857406616,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\Sacramento_slr_trend_lecz.tif
+Riverside,CA,19197,706,0,0,0,True,0.5326902866363525,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\CA\Riverside_slr_trend_lecz.tif
+Lincoln,OR,2738,316,229,137,366,True,1.9199481010437012,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\OR\Lincoln_slr_trend_lecz.tif
+Tillamook,OR,3111,320,241,111,352,True,1.9951939582824707,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\OR\Tillamook_slr_trend_lecz.tif
+Coos,OR,4417,446,314,176,490,True,3.027726411819458,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\OR\Coos_slr_trend_lecz.tif
+Douglas,OR,13534,161,132,70,202,True,8.241288423538208,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\OR\Douglas_slr_trend_lecz.tif
+Lane,OR,12322,147,101,75,176,True,7.896987676620483,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\OR\Lane_slr_trend_lecz.tif
+Clatsop,OR,2370,461,318,175,493,True,1.6996557712554932,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\OR\Clatsop_slr_trend_lecz.tif
+Curry,OR,4499,108,195,29,224,True,2.9004318714141846,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\OR\Curry_slr_trend_lecz.tif
+Benton,OR,1892,0,0,0,0,False,0.08069014549255371,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\OR\Benton_slr_trend_lecz.tif
+Josephine,OR,4450,0,0,0,0,False,0.1200401782989502,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\OR\Josephine_slr_trend_lecz.tif
+Columbia,OR,1851,284,202,103,305,True,1.2268791198730469,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\OR\Columbia_slr_trend_lecz.tif
+Multnomah,OR,1321,193,180,112,292,True,0.9800341129302979,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\OR\Multnomah_slr_trend_lecz.tif
+Clackamas,OR,5083,11,0,0,0,True,0.3575289249420166,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\OR\Clackamas_slr_trend_lecz.tif
+King,WA,5943,145,378,16,394,True,4.4375176429748535,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\WA\King_slr_trend_lecz.tif
+Grays Harbor,WA,5292,548,354,245,599,True,4.107591152191162,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\WA\Grays_Harbor_slr_trend_lecz.tif
+Whatcom,WA,5937,214,191,81,272,True,3.9395570755004883,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\WA\Whatcom_slr_trend_lecz.tif
+Pierce,WA,4726,235,388,33,421,True,3.3928964138031006,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\WA\Pierce_slr_trend_lecz.tif
+Pacific,WA,2731,687,391,315,706,True,2.070891857147217,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\WA\Pacific_slr_trend_lecz.tif
+Thurston,WA,2097,91,173,22,195,True,1.433032751083374,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\WA\Thurston_slr_trend_lecz.tif
+Island,WA,745,290,371,53,424,True,0.6390900611877441,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\WA\Island_slr_trend_lecz.tif
+San Juan,WA,754,116,499,4,503,True,0.6900308132171631,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\WA\San_Juan_slr_trend_lecz.tif
+Snohomish,WA,5706,287,198,125,323,True,4.298394441604614,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\WA\Snohomish_slr_trend_lecz.tif
+Jefferson,WA,5065,247,423,25,448,True,3.714726686477661,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\WA\Jefferson_slr_trend_lecz.tif
+Wahkiakum,WA,782,146,129,49,178,True,0.5696308612823486,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\WA\Wahkiakum_slr_trend_lecz.tif
+Skagit,WA,4893,400,339,184,523,True,3.513096570968628,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\WA\Skagit_slr_trend_lecz.tif
+Mason,WA,2773,225,340,23,363,True,2.0007355213165283,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\WA\Mason_slr_trend_lecz.tif
+Kitsap,WA,1247,219,387,20,407,True,0.9834291934967041,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\WA\Kitsap_slr_trend_lecz.tif
+Clallam,WA,4843,237,363,38,401,True,3.3874425888061523,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\WA\Clallam_slr_trend_lecz.tif
+Cowlitz,WA,3149,169,119,72,191,True,2.1882007122039795,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\WA\Cowlitz_slr_trend_lecz.tif
+Clark,WA,1772,146,111,86,197,True,1.0747361183166504,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\WA\Clark_slr_trend_lecz.tif
+Lewis,WA,6561,0,0,0,0,False,0.710867166519165,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\WA\Lewis_slr_trend_lecz.tif
+Skamania,WA,4521,7,42,0,42,True,2.4823873043060303,c:\Users\J01040445\Downloads\1. ASBPA\a1_sea_level_rise_trend\WA\Skamania_slr_trend_lecz.tif
